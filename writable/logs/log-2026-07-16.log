@@ -1,0 +1,77 @@
+DEBUG - 2026-07-16 09:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-16 09:21:17 --> ErrorException: Undefined variable $warning
+[Method: GET, Route: general-expense]
+in APPPATH\Views\lte_layout\modal\delete.php on line 39.
+ 1 APPPATH\Views\lte_layout\modal\delete.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $warning', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php', 39)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_layout/modal/delete', [], true)
+ 5 APPPATH\Views\general_expense\vCell.php(37): view('lte_layout/modal/delete', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\general_expense\vCell->ModalDelete()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\general_expense\vCell), 'ModalDelete', [], 'App\\Views\\general_expense\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\general_expense\\vCell::ModalDelete', [], 0, 'AppViewsgeneral_expensevCellModalDelete40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\general_expense\index.php(51): view_cell('App\\Views\\general_expense\\vCell::ModalDelete')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\general_expense\\index.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('general_expense/index', [], true)
+13 APPPATH\Controllers\vGeneralExpense.php(15): view('general_expense/index')
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vGeneralExpense->index()
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vGeneralExpense))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-16 09:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-16 09:22:09 --> ErrorException: Undefined variable $on_success
+[Method: GET, Route: general-expense]
+in APPPATH\Views\lte_layout\modal\delete.php on line 118.
+ 1 APPPATH\Views\lte_layout\modal\delete.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $on_success', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php', 118)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_layout/modal/delete', [], true)
+ 5 APPPATH\Views\general_expense\vCell.php(37): view('lte_layout/modal/delete', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\general_expense\vCell->ModalDelete()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\general_expense\vCell), 'ModalDelete', [], 'App\\Views\\general_expense\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\general_expense\\vCell::ModalDelete', [], 0, 'AppViewsgeneral_expensevCellModalDelete40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\general_expense\index.php(51): view_cell('App\\Views\\general_expense\\vCell::ModalDelete')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\general_expense\\index.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('general_expense/index', [], true)
+13 APPPATH\Controllers\vGeneralExpense.php(15): view('general_expense/index')
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vGeneralExpense->index()
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vGeneralExpense))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-16 09:22:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-16 09:22:11 --> ErrorException: Undefined variable $on_success
+[Method: GET, Route: general-expense]
+in APPPATH\Views\lte_layout\modal\delete.php on line 118.
+ 1 APPPATH\Views\lte_layout\modal\delete.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $on_success', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php', 118)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\delete.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_layout/modal/delete', [], true)
+ 5 APPPATH\Views\general_expense\vCell.php(37): view('lte_layout/modal/delete', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\general_expense\vCell->ModalDelete()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\general_expense\vCell), 'ModalDelete', [], 'App\\Views\\general_expense\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\general_expense\\vCell::ModalDelete', [], 0, 'AppViewsgeneral_expensevCellModalDelete40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\general_expense\index.php(51): view_cell('App\\Views\\general_expense\\vCell::ModalDelete')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\general_expense\\index.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('general_expense/index', [], true)
+13 APPPATH\Controllers\vGeneralExpense.php(15): view('general_expense/index')
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vGeneralExpense->index()
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vGeneralExpense))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-16 09:22:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:04:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:14:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:14:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:14:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:14:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:15:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-16 10:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

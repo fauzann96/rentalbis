@@ -1,0 +1,1657 @@
+DEBUG - 2025-11-13 03:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:27:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:27:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:27:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:33:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:37:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:40:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:41:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:42:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:43:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:48:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:48:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:48:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:53:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 03:53:00 --> Error: Call to undefined method CodeIgniter\HTTP\IncomingRequest::getPos()
+[Method: POST, Route: trip_report/16/create]
+in APPPATH\Controllers\TripReportController.php on line 60.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('16')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 03:53:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 03:53:15 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: trip_report/16/create]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\TripReportController.php(67): CodeIgniter\Model->update('', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('16')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 03:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 03:53:34 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: trip_report/16/create]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\TripReportController.php(67): CodeIgniter\Model->update('', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('16')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 03:53:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:54:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:54:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 03:54:04 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: trip_report/16/create]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\TripReportController.php(67): CodeIgniter\Model->update('16', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('16')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 03:58:37 --> ParseError: syntax error, unexpected token ","
+[Method: GET, Route: trip_report/16/create]
+in APPPATH\Controllers\TripReportController.php on line 64.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\TripReportController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TripReportController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TripReportController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\TripReportController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 03:58:38 --> ParseError: syntax error, unexpected token ","
+[Method: GET, Route: trip_report]
+in APPPATH\Controllers\TripReportController.php on line 64.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\TripReportController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TripReportController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TripReportController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\TripReportController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 03:58:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 03:58:43 --> ParseError: syntax error, unexpected token ","
+[Method: GET, Route: trip_report]
+in APPPATH\Controllers\TripReportController.php on line 64.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\TripReportController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\TripReportController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\TripReportController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\TripReportController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 03:58:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:58:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:59:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 03:59:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:03:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:03:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:04:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:05:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:05:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:05:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:09:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:11:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:13:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:13:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:19:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:20:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:21:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:28:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:30:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:30:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:30:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:33:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:35:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:35:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:37:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:38:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:38:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:38:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:39:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:39:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:40:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:41:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:42:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:43:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:44:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:45:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:45:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:46:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:46:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 04:46:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:03:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:03:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 05:08:39 --> mysqli_sql_exception: Unknown column 'fleet.name' in 'field list' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_t...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_t...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_t...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_t...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Controllers\FleetController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetController->index()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-13 05:08:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet.name' in 'field list'
+[Method: GET, Route: fleet]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\FleetController.php(13): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 05:08:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\FleetController.php(13): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 05:08:39 --> [Caused by] mysqli_sql_exception: Unknown column 'fleet.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `fleet_id`, `fleet`.`name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\FleetController.php(13): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 05:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 05:10:40 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: fleet]
+in APPPATH\Views\fleet\index_fleet.php on line 28.
+ 1 APPPATH\Views\fleet\index_fleet.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\index_fleet.php', 28)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\index_fleet.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/index_fleet', [], true)
+ 5 APPPATH\Controllers\FleetController.php(36): view('fleet/index_fleet', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 05:11:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 05:11:15 --> mysqli_sql_exception: Unknown column 'fleet.name' in 'field list' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_t...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_t...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_t...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_t...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+#6 C:\xampp\htdocs\rentalbis\app\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+#7 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-13 05:11:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet.name' in 'field list'
+[Method: GET, Route: fleet/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 4 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 05:11:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 6 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 05:11:15 --> [Caused by] mysqli_sql_exception: Unknown column 'fleet.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, `ownership_status`.`name` as `ownership_name`, `fleet_id`, `fleet`.`name`, `seat_capacity`, `seat_configuration`
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 7 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 05:11:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 05:11:49 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Controllers\FleetController.php on line 42.
+ 1 APPPATH\Controllers\FleetController.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\FleetController.php', 42)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 05:11:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:12:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 05:14:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 05:33:12 --> mysqli_sql_exception: Incorrect table definition; there can be only one auto column and it must be defined as a key in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `f...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `f...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `f...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `f...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2025-11-13-051618_CreateFleetMaintenance.php(52): CodeIgniter\Database\Forge->createTable('fleet_maintenan...')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateFleetMaintenance->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-11-13 05:56:40 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'UNSIGNED NOT NULL,
+	`created_at` DATETIME NOT NULL,
+	`updated_at` DATETIME NU...' at line 5 in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `f...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `f...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `f...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `f...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2025-11-13-051618_CreateFleetMaintenance.php(52): CodeIgniter\Database\Forge->createTable('fleet_maintenan...')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\CreateFleetMaintenance->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-13 07:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:16:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 07:28:02 --> mysqli_sql_exception: Unknown column 'fleet_type.name' in 'field list' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_i...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_i...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_i...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_i...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Controllers\FleetMaintenanceController.php(15): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->index()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-13 07:28:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet_type.name' in 'field list'
+[Method: GET, Route: fleet_maintenance]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\FleetMaintenanceController.php(15): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:28:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fleet_type.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\FleetMaintenanceController.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:28:02 --> [Caused by] mysqli_sql_exception: Unknown column 'fleet_type.name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_id`, `fleet_name`, `fleet_type`.`name` as `type_name`, `seat_capacity`, `seat_configuration`
+FROM `fleet_maintenance`
+LEFT JOIN `fleet` ON `fleet_seq` = `fleet_id`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\FleetMaintenanceController.php(15): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:28:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:28:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:31:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:31:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "fleet_maintenance/fleet_maintenance_create.php"
+[Method: GET, Route: fleet_maintenance/create]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('fleet_maintenance/fleet_maintenance_create.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_create', [], true)
+ 3 APPPATH\Controllers\FleetMaintenanceController.php(51): view('fleet_maintenance/fleet_maintenance_create')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:31:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:33:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:33:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:33:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:38:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:39:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:39:40 --> ErrorException: Undefined array key "seat_capacity"
+[Method: GET, Route: fleet_alocation/16/choose_fleet]
+in APPPATH\Views\fleet_alocation\fleet_alocation_choose_fleet.php on line 53.
+ 1 APPPATH\Views\fleet_alocation\fleet_alocation_choose_fleet.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "seat_capacity"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_alocation\\fleet_alocation_choose_fleet.php', 53)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_alocation\\fleet_alocation_choose_fleet.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_alocation/fleet_alocation_choose_fleet', [], true)
+ 5 APPPATH\Controllers\FleetAlocationController.php(53): view('fleet_alocation/fleet_alocation_choose_fleet', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetAlocationController->chooseFleet('16')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:40:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 07:40:52 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`' at line 1 in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_t...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_t...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_t...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_t...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\Fleet.php(83): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\FleetAlocationController.php(47): App\Models\Fleet->getAll()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetAlocationController->chooseFleet('16')
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-11-13 07:40:52 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`' at line 1
+[Method: GET, Route: fleet_alocation/16/choose_fleet]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\Fleet.php(83): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\FleetAlocationController.php(47): App\Models\Fleet->getAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetAlocationController->chooseFleet('16')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:40:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\Fleet.php(83): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\FleetAlocationController.php(47): App\Models\Fleet->getAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetAlocationController->chooseFleet('16')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:40:52 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `fleet_type`.`name` as `type_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\Fleet.php(83): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\FleetAlocationController.php(47): App\Models\Fleet->getAll()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetAlocationController->chooseFleet('16')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:41:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:41:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:41:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:41:20 --> ErrorException: Undefined array key "type_name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Views\fleet\fleet_view.php on line 12.
+ 1 APPPATH\Views\fleet\fleet_view.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "type_name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php', 12)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/fleet_view', [], true)
+ 5 APPPATH\Controllers\FleetController.php(43): view('fleet/fleet_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:41:55 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Views\fleet\fleet_view.php on line 12.
+ 1 APPPATH\Views\fleet\fleet_view.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php', 12)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/fleet_view', [], true)
+ 5 APPPATH\Controllers\FleetController.php(43): view('fleet/fleet_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-11-13 07:42:33 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1 in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ownersh...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownersh...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownersh...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownersh...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+#6 C:\xampp\htdocs\rentalbis\app\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+#7 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-13 07:42:33 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+[Method: GET, Route: fleet/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 4 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:42:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 6 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:42:33 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 7 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:42:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:42:58 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Views\fleet\fleet_view.php on line 12.
+ 1 APPPATH\Views\fleet\fleet_view.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php', 12)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/fleet_view', [], true)
+ 5 APPPATH\Controllers\FleetController.php(43): view('fleet/fleet_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-11-13 07:43:11 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1 in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ownersh...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownersh...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownersh...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownersh...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+#6 C:\xampp\htdocs\rentalbis\app\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+#7 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-13 07:43:11 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+[Method: GET, Route: fleet/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 4 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:43:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 6 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-13 07:43:11 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '*
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownershi...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ownership_status`.`name` as `ownership_name`, *
+FROM `fleet`
+JOIN `fleet_type` ON `type_seq`=`fleet_type_id`
+JOIN `ownership_status` ON `ownership_seq`=`ownership_status_id`
+WHERE `fleet`.`fleet_id` = :fleet.fleet_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '1')
+ 7 APPPATH\Controllers\FleetController.php(38): CodeIgniter\BaseModel->find('1')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:43:19 --> ErrorException: Undefined array key "fleet_name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Controllers\FleetController.php on line 42.
+ 1 APPPATH\Controllers\FleetController.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fleet_name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\FleetController.php', 42)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:43:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:43:37 --> ErrorException: Undefined array key "fleet_name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Controllers\FleetController.php on line 42.
+ 1 APPPATH\Controllers\FleetController.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fleet_name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\FleetController.php', 42)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:47:21 --> ErrorException: Undefined array key "type_name"
+[Method: GET, Route: fleet/1]
+in APPPATH\Views\fleet\fleet_view.php on line 12.
+ 1 APPPATH\Views\fleet\fleet_view.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "type_name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php', 12)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet\\fleet_view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/fleet_view', [], true)
+ 5 APPPATH\Controllers\FleetController.php(44): view('fleet/fleet_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:47:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:47:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:47:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 07:47:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:47:48 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:49:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:49:00 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:20 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:21 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:21 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:23 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:23 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:23 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:39 --> ErrorException: Undefined variable $leet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $leet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:39 --> ErrorException: Undefined variable $leet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $leet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:39 --> ErrorException: Undefined variable $leet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $leet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:40 --> ErrorException: Undefined variable $leet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $leet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:50:42 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 18.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 18)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:52:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:52:10 --> ErrorException: Undefined variable $fleet_reserved
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 36.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_reserved', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:52:12 --> ErrorException: Undefined variable $fleet_reserved
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 36.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_reserved', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:53:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:53:01 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 36.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:54:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:54:21 --> ErrorException: Undefined variable $fleet_reserved
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 25.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_reserved', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 25)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:54:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:54:42 --> ErrorException: Undefined array key "seat_capacity"
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 25.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "seat_capacity"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 25)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(57): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 07:55:00 --> Error: Call to a member function findAll() on null
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Controllers\FleetMaintenanceController.php on line 53.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 07:55:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:02:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:03:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:03:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-13 08:27:33 --> mysqli_sql_exception: Unknown column 'maintenance_id' in 'fleet_maintenance' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(772): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2025-11-13-082316_AddMaintenanceDate.php(19): CodeIgniter\Database\Forge->addColumn('fleet_maintenan...', Array)
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddMaintenanceDate->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-11-13 08:27:57 --> mysqli_sql_exception: Invalid default value for 'fleet_maintenance_date' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(772): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2025-11-13-082316_AddMaintenanceDate.php(19): CodeIgniter\Database\Forge->addColumn('fleet_maintenan...', Array)
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddMaintenanceDate->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+DEBUG - 2025-11-13 08:30:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:31:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:32:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:36:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 08:37:24 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: fleet_maintenance]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_index.php on line 56.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_index.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_index.php', 56)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_index', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(39): view('fleet_maintenance/fleet_maintenance_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 08:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:37:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 08:37:34 --> ErrorException: Undefined variable $fleets
+[Method: GET, Route: fleet_maintenance/1/update]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 34.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleets', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 34)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(87): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->update('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 08:38:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:38:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:38:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:38:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:38:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:39:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:40:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:40:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:41:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:44:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:44:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:45:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:48:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:48:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:49:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:54:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:54:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:54:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:54:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 08:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:38:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:38:15 --> ParseError: syntax error, unexpected token ";", expecting "]"
+[Method: GET, Route: fleet]
+in APPPATH\Cells\DefaultLayout.php on line 48.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Cells\\DefaultLayout.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Cells\\DefaultLayout')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Cells\\DefaultLayout')
+ 4 SYSTEMPATH\Config\Factories.php(291): class_exists('App\\Cells\\DefaultLayout')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'DefaultLayout')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 9 APPPATH\Views\default_layout\default.php(25): view_cell('DefaultLayout::showNavbar')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\default_layout\\default.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('default_layout/default', [], true)
+13 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/index_fleet', [], true)
+14 APPPATH\Controllers\FleetController.php(36): view('fleet/index_fleet', [...])
+15 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+16 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+17 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+18 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+19 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+20 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:38:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:38:22 --> ParseError: syntax error, unexpected token ";", expecting "]"
+[Method: GET, Route: fleet]
+in APPPATH\Cells\DefaultLayout.php on line 48.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Cells\\DefaultLayout.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Cells\\DefaultLayout')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Cells\\DefaultLayout')
+ 4 SYSTEMPATH\Config\Factories.php(291): class_exists('App\\Cells\\DefaultLayout')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'DefaultLayout')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 9 APPPATH\Views\default_layout\default.php(25): view_cell('DefaultLayout::showNavbar')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\default_layout\\default.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('default_layout/default', [], true)
+13 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/index_fleet', [], true)
+14 APPPATH\Controllers\FleetController.php(36): view('fleet/index_fleet', [...])
+15 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+16 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+17 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+18 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+19 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+20 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:38:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:38:23 --> ParseError: syntax error, unexpected token ";", expecting "]"
+[Method: GET, Route: fleet]
+in APPPATH\Cells\DefaultLayout.php on line 48.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Cells\\DefaultLayout.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Cells\\DefaultLayout')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Cells\\DefaultLayout')
+ 4 SYSTEMPATH\Config\Factories.php(291): class_exists('App\\Cells\\DefaultLayout')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'DefaultLayout')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 9 APPPATH\Views\default_layout\default.php(25): view_cell('DefaultLayout::showNavbar')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\default_layout\\default.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('default_layout/default', [], true)
+13 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet/index_fleet', [], true)
+14 APPPATH\Controllers\FleetController.php(36): view('fleet/index_fleet', [...])
+15 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetController->index()
+16 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetController))
+17 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+18 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+19 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+20 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:39:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:39:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:40:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:40:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:43:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:25 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:33 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:35 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:35 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:35 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:35 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:43:35 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: reservation/29]
+in APPPATH\Views\reservation\reservation_view.php on line 72.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:43:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:44:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:44:45 --> ArgumentCountError: Too few arguments to function number_to_currency(), 1 passed in C:\xampp\htdocs\rentalbis\app\Views\reservation\reservation_view.php on line 76 and at least 2 expected
+[Method: GET, Route: reservation/29]
+in SYSTEMPATH\Helpers\number_helper.php on line 123.
+ 1 APPPATH\Views\reservation\reservation_view.php(76): number_to_currency(3000000.0)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_view', [], true)
+ 5 APPPATH\Controllers\ReservationController.php(51): view('reservation/reservation_view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:45:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:45:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:46:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:48:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:48:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:51:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:52:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:52:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:52:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:53:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:54:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 11:54:05 --> ParseError: syntax error, unexpected single-quoted string "min", expecting "]"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Views\reservation\reservation_create.php on line 82.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_create', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(147): view('reservation/reservation_create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 11:54:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 11:56:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 12:02:16 --> ParseError: syntax error, unexpected variable "$viewData"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Controllers\ReservationController.php on line 146.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\ReservationController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReservationController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReservationController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ReservationController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 12:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:03:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:04:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:05:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:06:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:06:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-13 12:07:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-13 12:07:13 --> ErrorException: Undefined array key "fleet_type_seq"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Views\reservation\reservation_create.php on line 122.
+ 1 APPPATH\Views\reservation\reservation_create.php(122): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fleet_type_seq"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_create.php', 122)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_create', [], true)
+ 5 APPPATH\Controllers\ReservationController.php(150): view('reservation/reservation_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-13 12:07:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

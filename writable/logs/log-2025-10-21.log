@@ -1,0 +1,159 @@
+CRITICAL - 2025-10-21 07:51:18 --> CodeIgniter\View\Exceptions\ViewException: Unable to locate view cell class: "DefaultLayout".
+[Method: GET, Route: layout/default]
+in SYSTEMPATH\View\Cell.php on line 190.
+ 1 SYSTEMPATH\View\Cell.php(190): CodeIgniter\View\Exceptions\ViewException::forInvalidCellClass('DefaultLayout')
+ 2 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 3 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 4 APPPATH\Views\lte_layout\default.php(21): view_cell('DefaultLayout::showNavbar')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\default.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('lte_layout/default', [], true)
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 9 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 07:52:00 --> CodeIgniter\View\Exceptions\ViewException: Unable to locate view cell class: "DefaultLayout".
+[Method: GET, Route: layout/default]
+in SYSTEMPATH\View\Cell.php on line 190.
+ 1 SYSTEMPATH\View\Cell.php(190): CodeIgniter\View\Exceptions\ViewException::forInvalidCellClass('DefaultLayout')
+ 2 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 3 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 4 APPPATH\Views\lte_layout\default.php(21): view_cell('DefaultLayout::showNavbar')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\default.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('lte_layout/default', [], true)
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 9 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 07:52:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 07:52:39 --> CodeIgniter\View\Exceptions\ViewException: Unable to locate view cell class: "DefaultLayout".
+[Method: GET, Route: layout/default]
+in SYSTEMPATH\View\Cell.php on line 190.
+ 1 SYSTEMPATH\View\Cell.php(190): CodeIgniter\View\Exceptions\ViewException::forInvalidCellClass('DefaultLayout')
+ 2 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('DefaultLayout:showNavbar')
+ 3 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', null, 0, null)
+ 4 APPPATH\Views\lte_layout\default.php(21): view_cell('DefaultLayout::showNavbar')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\default.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('lte_layout/default', [], true)
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 9 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 07:54:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 07:54:02 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "adminlte_layout/default_navbar.php"
+[Method: GET, Route: layout/default]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('adminlte_layout/default_navbar.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('adminlte_layout/default_navbar', [], true)
+ 3 APPPATH\Cells\DefaultLayout.php(41): view('adminlte_layout/default_navbar', [...])
+ 4 SYSTEMPATH\View\Cell.php(290): App\Cells\DefaultLayout->showNavbar([])
+ 5 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Cells\DefaultLayout), 'showNavbar', [], 'App\\Cells\\DefaultLayout')
+ 6 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('DefaultLayout::showNavbar', [], 0, 'AppCellsDefaultLayoutshowNavbar40cd750bba9870f18aada2478b24840a')
+ 7 APPPATH\Views\lte_layout\default.php(21): view_cell('DefaultLayout::showNavbar')
+ 8 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\default.php')
+ 9 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('lte_layout/default', [], true)
+11 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+12 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+13 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+14 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+15 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+16 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+17 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+18 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 07:54:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:04:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:06:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:13:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:15:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 08:17:28 --> ParseError: syntax error, unexpected double-quoted string ">", expecting "," or ";"
+[Method: GET, Route: layout/default]
+in APPPATH\Views\adminlte_layout\default.php on line 15.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('adminlte_layout/default', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 08:17:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:19:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:23:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:23:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:25:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 08:28:17 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: layout/default]
+in APPPATH\Views\adminlte_layout\default.php on line 61.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('adminlte_layout/default', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 08:28:34 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: layout/default]
+in APPPATH\Views\adminlte_layout\default.php on line 63.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('adminlte_layout/default', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 08:28:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 08:39:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "adminlte_layout/default.php"
+[Method: GET, Route: layout/default]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('adminlte_layout/default.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('adminlte_layout/default', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 08:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-21 08:40:36 --> ParseError: syntax error, unexpected token ";"
+[Method: GET, Route: layout/default]
+in APPPATH\Views\default_layout\default.php on line 41.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('default_layout/default', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_sample_layout/default', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('lte_sample_layout/default')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->defaultLayout()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-21 08:40:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 08:44:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-21 10:16:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

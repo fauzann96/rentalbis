@@ -1,0 +1,139 @@
+DEBUG - 2026-03-14 03:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:26:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:27:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:27:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:28:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:29:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:30:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:32:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:32:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:32:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:32:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:34:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:47:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:47:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:47:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:48:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:53:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-14 03:53:22 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 37.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 37)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(56): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-14 03:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 03:54:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 07:48:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-03-14 07:48:12 --> ErrorException: Undefined variable $fleet_maintenance
+[Method: GET, Route: fleet_maintenance/create]
+in APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php on line 37.
+ 1 APPPATH\Views\fleet_maintenance\fleet_maintenance_form.php(37): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_maintenance', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php', 37)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_maintenance\\fleet_maintenance_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_maintenance/fleet_maintenance_form', [], true)
+ 5 APPPATH\Controllers\FleetMaintenanceController.php(56): view('fleet_maintenance/fleet_maintenance_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetMaintenanceController->create('$1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-14 07:51:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 07:51:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 07:52:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-03-14 07:52:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-03-14 08:21:56 --> mysqli_sql_exception: Duplicate column name 'spending_seq' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(772): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2026-03-14-080157_AddSpendingToFleetMaintenance.php(20): CodeIgniter\Database\Forge->addColumn('fleet_maintenan...', Array)
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddSpendingToFleetMaintenance->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-14 08:23:39 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(1149): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2026-03-14-080157_AddSpendingToFleetMaintenance.php(23): CodeIgniter\Database\Forge->processIndexes('fleet_maintenan...')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddSpendingToFleetMaintenance->up()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-14 08:30:26 --> mysqli_sql_exception: Cannot drop column 'spending_seq': needed in a foreign key constraint 'rentalbis/fleet_maintenance_spending_seq_foreign' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(799): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2026-03-14-080157_AddSpendingToFleetMaintenance.php(34): CodeIgniter\Database\Forge->dropColumn('fleet_maintenan...', 'spending_seq')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddSpendingToFleetMaintenance->down()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(289): CodeIgniter\Database\MigrationRunner->migrate('down', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\MigrateRollback.php(101): CodeIgniter\Database\MigrationRunner->regress(24)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\MigrateRollback->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate:rollbac...', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-14 08:31:08 --> mysqli_sql_exception: Can't DROP FOREIGN KEY `fleet_maintenance_spending_seq`; check that it exists in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('ALTER TABLE `fl...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE `fl...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE `fl...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\Forge.php(539): CodeIgniter\Database\BaseConnection->query('ALTER TABLE `fl...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2026-03-14-080157_AddSpendingToFleetMaintenance.php(32): CodeIgniter\Database\Forge->dropForeignKey('fleet_maintenan...', 'fleet_maintenan...')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddSpendingToFleetMaintenance->down()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(289): CodeIgniter\Database\MigrationRunner->migrate('down', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\MigrateRollback.php(101): CodeIgniter\Database\MigrationRunner->regress(24)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\MigrateRollback->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate:rollbac...', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2026-03-14 08:31:36 --> mysqli_sql_exception: Can't DROP INDEX `spending_seq`; check that it exists in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('DROP INDEX `spe...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DROP INDEX `spe...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DROP INDEX `spe...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Forge.php(250): CodeIgniter\Database\BaseConnection->query('DROP INDEX `spe...')
+#4 C:\xampp\htdocs\rentalbis\app\Database\Migrations\2026-03-14-080157_AddSpendingToFleetMaintenance.php(33): CodeIgniter\Database\MySQLi\Forge->dropKey('fleet_maintenan...', 'spending_seq')
+#5 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(876): App\Database\Migrations\AddSpendingToFleetMaintenance->down()
+#6 C:\xampp\htdocs\rentalbis\system\Database\MigrationRunner.php(289): CodeIgniter\Database\MigrationRunner->migrate('down', Object(stdClass))
+#7 C:\xampp\htdocs\rentalbis\system\Commands\Database\MigrateRollback.php(101): CodeIgniter\Database\MigrationRunner->regress(24)
+#8 C:\xampp\htdocs\rentalbis\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\MigrateRollback->run(Array)
+#9 C:\xampp\htdocs\rentalbis\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate:rollbac...', Array)
+#10 C:\xampp\htdocs\rentalbis\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\xampp\htdocs\rentalbis\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}

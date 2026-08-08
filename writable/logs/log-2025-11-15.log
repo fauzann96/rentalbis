@@ -1,0 +1,881 @@
+DEBUG - 2025-11-15 03:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:36:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:37:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:38:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:38:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:38:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:38:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:38:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 03:41:38 --> ErrorException: Undefined variable $reservation_id
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Views\reservation\reservation_form.php on line 7.
+ 1 APPPATH\Views\reservation\reservation_form.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reservation_id', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_form.php', 7)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_form', [], true)
+ 5 APPPATH\Controllers\ReservationController.php(151): view('reservation/reservation_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 03:42:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:43:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:43:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 03:43:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Updates are not allowed unless they contain a "where" or "like" clause.
+[Method: POST, Route: reservation/29/update]
+in SYSTEMPATH\Model.php on line 456.
+ 1 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH\Controllers\ReservationController.php(161): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 03:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:44:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 03:44:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Updates are not allowed unless they contain a "where" or "like" clause.
+[Method: POST, Route: reservation/29/update]
+in SYSTEMPATH\Model.php on line 456.
+ 1 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate(null, [...])
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update(null, [...])
+ 3 APPPATH\Controllers\ReservationController.php(161): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 03:45:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:45:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:46:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:48:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:51:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:51:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:51:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:52:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:53:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 03:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:19:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:20:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 05:20:23 --> ParseError: syntax error, unexpected double-quoted string ">", expecting "," or ";"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Views\reservation\reservation_form.php on line 120.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_form', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(151): view('reservation/reservation_form', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 05:20:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 05:20:29 --> ErrorException: Undefined array key "fleet_reserved_id"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Views\reservation\reservation_form.php on line 118.
+ 1 APPPATH\Views\reservation\reservation_form.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fleet_reserved_id"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_form.php', 118)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation\\reservation_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_form', [], true)
+ 5 APPPATH\Controllers\ReservationController.php(151): view('reservation/reservation_form', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 05:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:26:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:26:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:30:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:31:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:31:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:36:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:38:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:40:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:41:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:41:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:42:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:45:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 05:59:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 05:59:34 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: reservation/29/update]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\ReservationController.php(184): CodeIgniter\Model->update('29', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:00:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 06:00:32 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: reservation/29/update]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update(null, [])
+ 3 APPPATH\Controllers\ReservationController.php(184): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:07:03 --> ParseError: syntax error, unexpected token ";"
+[Method: GET, Route: reservation/29/update]
+in APPPATH\Controllers\ReservationController.php on line 200.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\ReservationController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReservationController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReservationController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ReservationController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:07:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:07:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 06:07:43 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: reservation/29/update]
+in SYSTEMPATH\BaseModel.php on line 1008.
+ 1 SYSTEMPATH\BaseModel.php(1008): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update(null, [])
+ 3 APPPATH\Controllers\ReservationController.php(186): CodeIgniter\Model->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:09:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:09:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:09:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:10:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:13:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:13:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 06:13:59 --> TypeError: is_nan(): Argument #1 ($num) must be of type float, string given
+[Method: POST, Route: reservation/29/update]
+in APPPATH\Controllers\ReservationController.php on line 185.
+ 1 APPPATH\Controllers\ReservationController.php(185): is_nan('NaN')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:15:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:15:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:16:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:17:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:17:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:17:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:18:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:18:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:20:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:20:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:21:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:21:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:25:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:26:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:26:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:27:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:28:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:30:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:31:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:31:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:31:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:32:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:32:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:33:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 06:33:09 --> ErrorException: Array to string conversion
+[Method: POST, Route: reservation/29/update]
+in APPPATH\Controllers\ReservationController.php on line 209.
+ 1 APPPATH\Controllers\ReservationController.php(209): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\ReservationController.php', 209)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->update('29')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:33:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:40:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:41:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-15 06:41:04 --> mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-11-15 06:41:04 --> CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:04 --> [Caused by] mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:41:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-15 06:41:14 --> mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-11-15 06:41:14 --> CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:14 --> [Caused by] mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:41:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:41:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:41:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-15 06:41:26 --> mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-11-15 06:41:26 --> CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:41:26 --> [Caused by] mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:42:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-15 06:42:07 --> mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`' in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2025-11-15 06:42:07 --> CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:42:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 06:42:07 --> [Caused by] mysqli_sql_exception: BIGINT UNSIGNED value is out of range in '(to_days(`rentalbis`.`reservation`.`end_date`) - to_days(`rentalbis`.`reservation`.`start_date`) + 1) * `rentalbis`.`fleet_type_reserved`.`rental_price` + `rentalbis`.`fleet_type_reserved`.`fuel_costs` + `rentalbis`.`fleet_type_reserved`.`driver_fees` + `rentalbis`.`fleet_type_reserved`.`toll_fees` + `rentalbis`.`fleet_type_reserved`.`conductor_fees` - `rentalbis`.`fleet_type_reserved`.`tr_fuel_costs`'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees-tr_fuel_costs-tr_toll_fees-tr_driver_fees-tr_conductor_fees) as total_margin
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 06:43:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:43:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:46:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:47:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:47:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:48:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 06:49:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:00:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 07:00:14 --> ErrorException: Undefined array key "total_margin"
+[Method: GET, Route: trip_report]
+in APPPATH\Views\trip_report\trip_report_index.php on line 74.
+ 1 APPPATH\Views\trip_report\trip_report_index.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "total_margin"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\trip_report\\trip_report_index.php', 74)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\trip_report\\trip_report_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('trip_report/trip_report_index', [], true)
+ 5 APPPATH\Controllers\TripReportController.php(51): view('trip_report/trip_report_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-15 07:02:06 --> ErrorException: Undefined variable $frd_key
+[Method: GET, Route: trip_report]
+in APPPATH\Controllers\TripReportController.php on line 21.
+ 1 APPPATH\Controllers\TripReportController.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $frd_key', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\TripReportController.php', 21)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 07:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:02:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:03:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:17:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:18:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:18:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:18:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 07:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 14:55:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 14:55:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:03:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:03:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 15:03:22 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: reservation/29/payment/create]
+in APPPATH\Cells\FormOptions.php on line 52.
+ 1 APPPATH\Cells\FormOptions.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Cells\\FormOptions.php', 52)
+ 2 SYSTEMPATH\View\Cell.php(290): App\Cells\FormOptions->ownershipStatus([...])
+ 3 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Cells\FormOptions), 'ownershipStatus', [...], 'App\\Cells\\FormOptions')
+ 4 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('FormOptions::ownershipStatus', [...], 0, 'AppCellsFormOptionsownershipStatuscfff9ea39c0f43a5c50937f5ba8d2ee2')
+ 5 APPPATH\Views\reservation_payment\reservation_payment_form.php(39): view_cell('FormOptions::ownershipStatus', [...])
+ 6 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php')
+ 7 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_payment/reservation_payment_form', [], true)
+ 9 APPPATH\Controllers\ReservationPaymentController.php(12): view('reservation_payment/reservation_payment_form')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationPaymentController->create('29')
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationPaymentController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 15:25:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:25:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:29:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:29:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:36:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:36:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:36:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 15:36:20 --> ParseError: syntax error, unexpected token "}"
+[Method: GET, Route: reservation/29/payment/create]
+in APPPATH\Cells\FormCheck.php on line 23.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Cells\\FormCheck.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Cells\\FormCheck')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Cells\\FormCheck')
+ 4 SYSTEMPATH\Config\Factories.php(291): class_exists('App\\Cells\\FormCheck')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'FormCheck')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('FormCheck:reservationPaymentType')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('FormCheck::reservationPaymentType', null, 0, null)
+ 9 APPPATH\Views\reservation_payment\reservation_payment_form.php(32): view_cell('FormCheck::reservationPaymentType')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_payment/reservation_payment_form', [], true)
+13 APPPATH\Controllers\ReservationPaymentController.php(12): view('reservation_payment/reservation_payment_form')
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationPaymentController->create('29')
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationPaymentController))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 15:36:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:38:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:42:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:48:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:48:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:49:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:49:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:49:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:57:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:58:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:59:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 15:59:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:01:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 16:01:04 --> ErrorException: Undefined variable $payment
+[Method: GET, Route: reservation/29/payment/create]
+in APPPATH\Views\reservation_payment\reservation_payment_form.php on line 19.
+ 1 APPPATH\Views\reservation_payment\reservation_payment_form.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $payment', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php', 19)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_payment/reservation_payment_form', [], true)
+ 5 APPPATH\Controllers\ReservationPaymentController.php(12): view('reservation_payment/reservation_payment_form')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationPaymentController->create('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationPaymentController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 16:01:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:19:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 16:19:57 --> ErrorException: Undefined variable $payment
+[Method: GET, Route: reservation/29/payment/create]
+in APPPATH\Views\reservation_payment\reservation_payment_form.php on line 7.
+ 1 APPPATH\Views\reservation_payment\reservation_payment_form.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $payment', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php', 7)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_payment\\reservation_payment_form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_payment/reservation_payment_form', [], true)
+ 5 APPPATH\Controllers\ReservationPaymentController.php(12): view('reservation_payment/reservation_payment_form')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationPaymentController->create('29')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationPaymentController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 16:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:23:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:24:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-15 16:37:46 --> ErrorException: Undefined variable $data
+[Method: POST, Route: reservation/29/payment/create]
+in APPPATH\Controllers\ReservationPaymentController.php on line 31.
+ 1 APPPATH\Controllers\ReservationPaymentController.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\rentalbis\\app\\Controllers\\ReservationPaymentController.php', 31)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationPaymentController->create('29')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationPaymentController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-15 16:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:38:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:38:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:38:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:38:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-15 16:39:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,267 @@
+DEBUG - 2026-07-15 03:27:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:36:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:39:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:42:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:42:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:42:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:42:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:43:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:43:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:43:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:53:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 03:54:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:00:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 04:00:02 --> ParseError: syntax error, unexpected token ";", expecting "]"
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\booking_vehicle\vCell.php on line 27.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\vCell.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Views\\booking_vehicle\\vCell')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Views\\booking_vehicle\\vCell')
+ 4 SYSTEMPATH\Config\Factories.php(298): class_exists('App\\Views\\booking_vehicle\\vCell')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'App\\Views\\booking_vehicle\\vCell')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('App\\Views\\booking_vehicle\\vCell:ModalDelete')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalDelete', null, 0, null)
+ 9 APPPATH\Views\booking\view.php(145): view_cell('App\\Views\\booking_vehicle\\vCell::ModalDelete')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+13 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 04:00:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:02:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:05:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:05:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:05:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:07:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:08:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:09:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:09:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:09:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:09:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:51:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 04:58:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:04:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:04:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 05:18:43 --> ParseError: syntax error, unexpected double-quoted string "datatable_id", expecting "]"
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\booking_vehicle\vCell.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\vCell.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Views\\booking_vehicle\\vCell')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Views\\booking_vehicle\\vCell')
+ 4 SYSTEMPATH\Config\Factories.php(298): class_exists('App\\Views\\booking_vehicle\\vCell')
+ 5 SYSTEMPATH\Config\Factories.php(151): CodeIgniter\Config\Factories::locateClass([...], 'App\\Views\\booking_vehicle\\vCell')
+ 6 SYSTEMPATH\View\Cell.php(187): CodeIgniter\Config\Factories::__callStatic('cells', [])
+ 7 SYSTEMPATH\View\Cell.php(79): CodeIgniter\View\Cell->determineClass('App\\Views\\booking_vehicle\\vCell:ModalDelete')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalDelete', null, 0, null)
+ 9 APPPATH\Views\booking\view.php(149): view_cell('App\\Views\\booking_vehicle\\vCell::ModalDelete')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+13 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 05:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:19:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:21:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:21:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:22:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 05:27:51 --> ErrorException: Undefined variable $form_id
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\booking_vehicle\form.php on line 10.
+ 1 APPPATH\Views\booking_vehicle\form.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $form_id', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\form.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking_vehicle/form', [], true)
+ 5 APPPATH\Views\booking_vehicle\vCell.php(52): view('booking_vehicle/form', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->FormItems()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'FormItems', [], 'App\\Views\\booking_vehicle\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::FormItems', [], 0, 'AppViewsbooking_vehiclevCellFormItems40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\booking_vehicle\vCell.php(40): view_cell('App\\Views\\booking_vehicle\\vCell::FormItems')
+10 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+11 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+12 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+13 APPPATH\Views\booking\view.php(150): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+14 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+15 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+17 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+18 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+19 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+20 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+21 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+22 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+23 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 05:28:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 05:28:23 --> ErrorException: Undefined variable $form_id
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\booking_vehicle\form.php on line 10.
+ 1 APPPATH\Views\booking_vehicle\form.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $form_id', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\form.php', 10)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\form.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking_vehicle/form', [], true)
+ 5 APPPATH\Views\booking_vehicle\vCell.php(53): view('booking_vehicle/form', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->FormItems()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'FormItems', [], 'App\\Views\\booking_vehicle\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::FormItems', [], 0, 'AppViewsbooking_vehiclevCellFormItems40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\booking_vehicle\vCell.php(41): view_cell('App\\Views\\booking_vehicle\\vCell::FormItems')
+10 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+11 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+12 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+13 APPPATH\Views\booking\view.php(150): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+14 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+15 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+16 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+17 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+18 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+19 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+20 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+21 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+22 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+23 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 05:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 05:28:35 --> ErrorException: Undefined variable $form_name
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\lte_layout\modal\create.php on line 15.
+ 1 APPPATH\Views\lte_layout\modal\create.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $form_name', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\create.php', 15)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\lte_layout\\modal\\create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('lte_layout/modal/create', [], true)
+ 5 APPPATH\Views\booking_vehicle\vCell.php(45): view('lte_layout/modal/create', [...])
+ 6 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+ 7 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+ 8 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+ 9 APPPATH\Views\booking\view.php(150): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+10 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+11 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+13 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+14 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+15 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+16 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+17 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+19 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 05:28:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:38:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:38:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:39:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:40:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:52:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:54:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 05:55:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:03:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:06:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:10:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 06:10:15 --> CodeIgniter\View\Exceptions\ViewException: App\Views\booking_vehicle\vCell::FormItems is not a valid method.
+[Method: GET, Route: booking/view/31]
+in SYSTEMPATH\View\Cell.php on line 101.
+ 1 SYSTEMPATH\View\Cell.php(101): CodeIgniter\View\Exceptions\ViewException::forInvalidCellMethod('App\\Views\\booking_vehicle\\vCell', 'FormItems')
+ 2 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::FormItems', [], 0, 'AppViewsbooking_vehiclevCellFormItems40cd750bba9870f18aada2478b24840a')
+ 3 APPPATH\Views\booking_vehicle\vCell.php(42): view_cell('App\\Views\\booking_vehicle\\vCell::FormItems')
+ 4 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+ 5 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+ 6 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+ 7 APPPATH\Views\booking\view.php(147): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+ 8 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+ 9 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+11 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+12 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+13 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+14 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 06:10:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:12:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:15:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:16:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:17:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:17:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:18:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:35:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:36:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 06:36:38 --> CodeIgniter\Exceptions\InvalidArgumentException: Cache key contains reserved characters {}()/\@:
+[Method: GET, Route: booking/view/31]
+in SYSTEMPATH\Cache\Handlers\BaseHandler.php on line 73.
+ 1 SYSTEMPATH\Cache\Handlers\FileHandler.php(87): CodeIgniter\Cache\Handlers\BaseHandler::validateKey('AppViewsbooking_vehiclevCellForm(booking_vehicleForm)40cd750bba9870f18aada2478b24840a', '')
+ 2 SYSTEMPATH\View\Cell.php(90): CodeIgniter\Cache\Handlers\FileHandler->get('AppViewsbooking_vehiclevCellForm(booking_vehicleForm)40cd750bba9870f18aada2478b24840a')
+ 3 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::Form(booking_vehicleForm)', [], 0, 'AppViewsbooking_vehiclevCellForm(booking_vehicleForm)40cd750bba9870f18aada2478b24840a')
+ 4 APPPATH\Views\booking_vehicle\modal\create.php(17): view_cell('App\\Views\\booking_vehicle\\vCell::Form(booking_vehicleForm)')
+ 5 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking_vehicle\\modal\\create.php')
+ 6 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking_vehicle/modal/create', [], true)
+ 8 APPPATH\Views\booking_vehicle\vCell.php(45): view('booking_vehicle/modal/create', [...])
+ 9 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+10 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+11 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+12 APPPATH\Views\booking\view.php(147): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+13 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+14 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+15 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+16 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+17 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+18 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+19 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+20 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+21 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+22 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 06:37:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-15 06:37:30 --> ParseError: syntax error, unexpected token "=", expecting "]"
+[Method: GET, Route: booking/view/31]
+in APPPATH\Views\booking_vehicle\modal\create.php on line 17.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking_vehicle/modal/create', [], true)
+ 3 APPPATH\Views\booking_vehicle\vCell.php(45): view('booking_vehicle/modal/create', [...])
+ 4 SYSTEMPATH\View\Cell.php(284): App\Views\booking_vehicle\vCell->ModalCreate()
+ 5 SYSTEMPATH\View\Cell.php(106): CodeIgniter\View\Cell->renderSimpleClass(Object(App\Views\booking_vehicle\vCell), 'ModalCreate', [], 'App\\Views\\booking_vehicle\\vCell')
+ 6 SYSTEMPATH\Common.php(1183): CodeIgniter\View\Cell->render('App\\Views\\booking_vehicle\\vCell::ModalCreate', [], 0, 'AppViewsbooking_vehiclevCellModalCreate40cd750bba9870f18aada2478b24840a')
+ 7 APPPATH\Views\booking\view.php(147): view_cell('App\\Views\\booking_vehicle\\vCell::ModalCreate')
+ 8 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\booking\\view.php')
+ 9 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+10 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('booking/view', [], true)
+11 APPPATH\Controllers\vBooking.php(25): view('booking/view', [...])
+12 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\vBooking->view('31')
+13 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\vBooking))
+14 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-07-15 06:37:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:38:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:39:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:42:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:44:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:48:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:50:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-15 06:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

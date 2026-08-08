@@ -1,0 +1,567 @@
+DEBUG - 2026-02-16 03:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:49:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:49:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:50:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:50:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:50:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:51:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:51:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:52:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 03:53:30 --> ParseError: syntax error, unexpected token "."
+[Method: GET, Route: reservation]
+in APPPATH\Views\reservation\reservation_index.php on line 73.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation/reservation_index', [], true)
+ 3 APPPATH\Controllers\ReservationController.php(48): view('reservation/reservation_index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 03:53:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:53:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:54:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:57:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 03:57:41 --> mysqli_sql_exception: Column 'rental_price' in field list is ambiguous in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-16 03:57:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 03:57:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 03:57:41 --> [Caused by] mysqli_sql_exception: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-16 03:58:02 --> mysqli_sql_exception: Column 'rental_price' in field list is ambiguous in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-16 03:58:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 03:58:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 03:58:02 --> [Caused by] mysqli_sql_exception: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 03:58:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:58:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:58:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:58:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:58:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 03:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 03:58:51 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: fleet_alocation]
+in APPPATH\Views\fleet_alocation\fleet_alocation_index.php on line 60.
+ 1 APPPATH\Views\fleet_alocation\fleet_alocation_index.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_alocation\\fleet_alocation_index.php', 60)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\fleet_alocation\\fleet_alocation_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('fleet_alocation/fleet_alocation_index', [], true)
+ 5 APPPATH\Controllers\FleetAlocationController.php(39): view('fleet_alocation/fleet_alocation_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FleetAlocationController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FleetAlocationController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 03:58:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:04:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:41:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 04:42:01 --> mysqli_sql_exception: Column 'rental_price' in field list is ambiguous in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-16 04:42:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+[Method: GET, Route: trip_report]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 04:42:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 04:42:01 --> [Caused by] mysqli_sql_exception: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+WHERE `assigned_fleet_id` IS NOT NULL', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\FleetTypeReserved.php(79): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\TripReportController.php(15): App\Models\FleetTypeReserved->getAllHasAssignedFleet()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 04:42:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:46:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:46:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:47:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-16 04:49:47 --> mysqli_sql_exception: Column 'rental_price' in field list is ambiguous in C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\rentalbis\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DAT...', 0)
+#1 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DAT...')
+#2 C:\xampp\htdocs\rentalbis\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DAT...')
+#3 C:\xampp\htdocs\rentalbis\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DAT...', Array, false)
+#4 C:\xampp\htdocs\rentalbis\system\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\rentalbis\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '65')
+#6 C:\xampp\htdocs\rentalbis\app\Models\FleetTypeReserved.php(83): CodeIgniter\BaseModel->find('65')
+#7 C:\xampp\htdocs\rentalbis\app\Controllers\TripReportController.php(59): App\Models\FleetTypeReserved->getHasAssignedFleet('65')
+#8 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(933): App\Controllers\TripReportController->create('65')
+#9 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+#10 C:\xampp\htdocs\rentalbis\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\rentalbis\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\rentalbis\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\rentalbis\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-16 04:49:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+[Method: GET, Route: reservation/trip_report/65/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = :fleet_type_reserved.id:', [...], false)
+ 2 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '65')
+ 4 APPPATH\Models\FleetTypeReserved.php(83): CodeIgniter\BaseModel->find('65')
+ 5 APPPATH\Controllers\TripReportController.php(59): App\Models\FleetTypeReserved->getHasAssignedFleet('65')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 04:49:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = \'65\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = \'65\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = :fleet_type_reserved.id:', [...], false)
+ 4 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '65')
+ 6 APPPATH\Models\FleetTypeReserved.php(83): CodeIgniter\BaseModel->find('65')
+ 7 APPPATH\Controllers\TripReportController.php(59): App\Models\FleetTypeReserved->getHasAssignedFleet('65')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('65')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-16 04:49:47 --> [Caused by] mysqli_sql_exception: Column 'rental_price' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = \'65\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = \'65\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = \'65\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *, ((DATEDIFF(end_date, start_date)+1)*rental_price+fuel_costs+driver_fees+toll_fees+conductor_fees) as total_price
+FROM `fleet_type_reserved`
+LEFT JOIN `reservation` ON `reservation_seq`=`reservation_id`
+LEFT JOIN `fleet` ON `assigned_fleet_id` = `fleet_id`
+LEFT JOIN `fleet_type` ON `fleet`.`type_seq` = `fleet_type_id`
+WHERE `assigned_fleet_id` IS NOT NULL
+AND `fleet_type_reserved`.`id` = :fleet_type_reserved.id:', [...], false)
+ 5 SYSTEMPATH\Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(611): CodeIgniter\Model->doFind(true, '65')
+ 7 APPPATH\Models\FleetTypeReserved.php(83): CodeIgniter\BaseModel->find('65')
+ 8 APPPATH\Controllers\TripReportController.php(59): App\Models\FleetTypeReserved->getHasAssignedFleet('65')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TripReportController->create('65')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TripReportController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 04:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 04:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:21:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:21:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 05:22:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:22:14 --> ErrorException: Undefined variable $fleet_reserved
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 33.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fleet_reserved', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:30:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:30:23 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 33.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 33)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:30:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:30:30 --> ErrorException: Undefined array key "total_price"
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 43.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "total_price"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 43)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:30:47 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 48.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 48)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:31:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:31:12 --> ErrorException: Undefined array key "tr_fuel_costs"
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 55.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tr_fuel_costs"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-16 05:31:37 --> ErrorException: Undefined array key "tr_toll_fees"
+[Method: GET, Route: reservation/65/report/create]
+in APPPATH\Views\reservation_report\reservation_report_create.php on line 64.
+ 1 APPPATH\Views\reservation_report\reservation_report_create.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tr_toll_fees"', 'C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php', 64)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\rentalbis\\app\\Views\\reservation_report\\reservation_report_create.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('reservation_report/reservation_report_create', [], true)
+ 5 APPPATH\Controllers\ReservationReportController.php(55): view('reservation_report/reservation_report_create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationReportController->create('65')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationReportController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-02-16 05:31:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:22:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:23:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:23:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:23:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:41:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:41:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:42:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:42:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:42:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:43:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:43:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:43:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-16 07:44:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
